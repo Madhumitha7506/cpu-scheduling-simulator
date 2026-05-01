@@ -1,0 +1,105 @@
+body{
+margin:0;
+font-family:'Segoe UI', sans-serif;
+background: linear-gradient(135deg,#141e30,#243b55);
+color:white;
+}
+
+/* Main container */
+.container{
+width:80%;
+margin:30px auto;
+text-align:center;
+}
+
+/* Title */
+h2{
+margin-bottom:20px;
+}
+
+/* Inputs */
+.input-section{
+display:flex;
+justify-content:center;
+gap:10px;
+margin-bottom:15px;
+}
+
+input{
+padding:10px;
+border-radius:8px;
+border:none;
+width:250px;
+}
+
+/* Buttons */
+.button-group{
+margin-bottom:20px;
+}
+
+button{
+padding:10px 20px;
+margin:5px;
+border:none;
+border-radius:20px;
+background:linear-gradient(45deg,#00c6ff,#0072ff);
+color:white;
+cursor:pointer;
+transition:0.3s;
+}
+
+button:hover{
+transform:scale(1.1);
+}
+
+/* Card layout */
+.card{
+background:rgba(255,255,255,0.1);
+padding:20px;
+border-radius:15px;
+margin-top:20px;
+box-shadow:0 10px 20px rgba(0,0,0,0.3);
+}
+
+/* Table */
+table{
+width:100%;
+border-collapse:collapse;
+margin-top:10px;
+background:white;
+color:black;
+border-radius:10px;
+overflow:hidden;
+}
+
+th{
+background:#0072ff;
+color:white;
+}
+
+td, th{
+padding:10px;
+text-align:center;
+}
+
+/* Gantt Chart */
+#ganttChart{
+display:flex;
+justify-content:center;
+flex-wrap:wrap;
+margin-top:10px;
+}
+
+.block{
+padding:12px;
+margin:5px;
+background:linear-gradient(45deg,#ff9a9e,#fad0c4);
+border-radius:8px;
+color:black;
+font-weight:bold;
+transition:0.3s;
+}
+
+.block:hover{
+transform:scale(1.1);
+}
